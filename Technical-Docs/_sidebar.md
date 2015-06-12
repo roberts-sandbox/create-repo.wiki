@@ -1,7 +1,7 @@
 #### Technical Docs
 
-####[[Taxonomies]]  
-[[Yo|Author]]  
+####[[Yo|Taxonomies]]  
+[[Author]]  
 [[Media Type]]  
 
 ####[[Post Types]]  
