@@ -1,16 +1,12 @@
 #### Technical Docs
 
-####[[Yo|Taxonomies]]  
-[[Author]]  
-[[Media Type]]  
-
 ####[[Post Types]]  
 [[Items]]  
 [[Members]]  
 [[Loans]]  
 [[Fines]]  
 
-####[[Taxonomies]]  
+####[[Tax|Taxonomies]]  
 [[Author]]  
 [[Media Type]]  
 
